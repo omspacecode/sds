@@ -1,7 +1,7 @@
 import { Hero, Panel } from "compositions";
 import { useMediaQuery } from "hooks";
 import { Flex, FlexItem, Section } from "layout";
-import { Accordion, AccordionItem, Image, Text, TextContentHeading, TextContentTitle } from "primitives";
+import { Image, Text, TextContentHeading, TextContentTitle } from "primitives";
 
 export function PanelSections() {
   const { isMobile } = useMediaQuery();
