@@ -97,37 +97,6 @@ export function PanelSections() {
         </Panel>
       </Section>
 
-      <Section padding={sectionPadding} variant="neutral">
-        <Flex container direction="column" alignSecondary="stretch" gap={flexGap}>
-          <TextContentHeading
-            align="center"
-            heading="Frequently Asked Questions"
-            subheading="Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list."
-          />
-          <Flex container type="third" alignPrimary="center">
-            <FlexItem size="major">
-              <Accordion>
-                <AccordionItem title="Title">
-                  Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
-                </AccordionItem>
-                <AccordionItem title="Title">
-                  Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
-                </AccordionItem>
-                <AccordionItem title="Title">
-                  Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
-                </AccordionItem>
-                <AccordionItem title="Title">
-                  Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
-                </AccordionItem>
-                <AccordionItem title="Title">
-                  Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
-                </AccordionItem>
-              </Accordion>
-            </FlexItem>
-          </Flex>
-        </Flex>
-      </Section>
-
       <Hero
         padding="4000"
         variant="image"
