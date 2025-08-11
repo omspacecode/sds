@@ -73,7 +73,16 @@ export function HeaderAuth() {
       {navItems.map((item) => (
         <NavigationPill
           key={item}
-          onPress={() => setPage(item.toLowerCase())}
+          onPress={() => {
+            const pageKey = item.toLowerCase();
+            setPage(pageKey);
+            // Connect to global navigation for About page
+            if (pageKey === "about" && (window as any).navigateTo) {
+              (window as any).navigateTo("about");
+            } else if (pageKey !== "about" && (window as any).navigateTo) {
+              (window as any).navigateTo("home");
+            }
+          }}
           isSelected={page === item.toLowerCase()}
         >
           {item}
