@@ -33,13 +33,13 @@ export function About() {
           <Image
             src="https://cdn.builder.io/api/v1/image/assets%2F83db4d91283a4dbc9917f4be2689a9a3%2F3cc4bb157d7d44a28dfd1c85491e8190?format=webp&width=800"
             alt="About us image 1"
-            aspectRatio="4-3"
+            aspectRatio="fill"
             size="large"
           />
           <Image
             src="https://cdn.builder.io/api/v1/image/assets%2F83db4d91283a4dbc9917f4be2689a9a3%2F3cc4bb157d7d44a28dfd1c85491e8190?format=webp&width=800"
             alt="About us image 2"
-            aspectRatio="4-3"
+            aspectRatio="fill"
             size="large"
           />
         </Panel>
