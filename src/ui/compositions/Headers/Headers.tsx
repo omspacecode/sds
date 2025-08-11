@@ -60,6 +60,7 @@ export function HeaderAuth() {
   const { isTabletDown } = useMediaQuery();
 
   const navItems = [
+    "About",
     "Pricing",
     "Solutions",
     "Community",
