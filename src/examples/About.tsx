@@ -1,4 +1,4 @@
-import { Footer, Header } from "compositions";
+import { Card, Footer, Header, Panel } from "compositions";
 import { useMediaQuery } from "hooks";
 import { Flex, FlexItem, Grid, Section } from "layout";
 import {
@@ -8,7 +8,6 @@ import {
   TextContentHeading,
   TextContentTitle,
 } from "primitives";
-import { Card } from "compositions";
 
 export function About() {
   const { isMobile, isTabletDown } = useMediaQuery();
