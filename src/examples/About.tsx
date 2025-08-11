@@ -54,86 +54,33 @@ export function About() {
             subheading="Subheading"
           />
           <Flex direction="column" gap="600">
-            <Card
-              direction="horizontal"
-              variant="stroke"
-              padding="600"
-              asset={
-                <Image
-                  src="https://cdn.builder.io/api/v1/image/assets%2F83db4d91283a4dbc9917f4be2689a9a3%2F3cc4bb157d7d44a28dfd1c85491e8190?format=webp&width=800"
-                  alt="Feature 1"
-                  aspectRatio="1-1"
-                  size="medium"
-                />
-              }
-            >
-              <Flex direction="column" gap="400">
-                <Flex direction="column" gap="200">
-                  <Text elementType="h3" variant="heading">
-                    Title
-                  </Text>
-                  <Text variant="body">
-                    Body text for whatever you'd like to say. Add main takeaway
-                    points, quotes, anecdotes, or even a very very short story.
-                  </Text>
+            {Array.from({ length: 3 }, (_, i) => (
+              <Card
+                key={i}
+                direction="horizontal"
+                variant="stroke"
+                padding="600"
+                asset={
+                  <Image
+                    src="https://cdn.builder.io/api/v1/image/assets%2F83db4d91283a4dbc9917f4be2689a9a3%2F3cc4bb157d7d44a28dfd1c85491e8190?format=webp&width=800"
+                    alt={`Feature ${i + 1}`}
+                    aspectRatio="1-1"
+                    size="medium"
+                  />
+                }
+              >
+                <Flex direction="column" gap="400">
+                  <Flex direction="column" gap="200">
+                    <Text elementType="h3">Title</Text>
+                    <Text>
+                      Body text for whatever you'd like to say. Add main takeaway
+                      points, quotes, anecdotes, or even a very very short story.
+                    </Text>
+                  </Flex>
+                  <Button variant="neutral">Button</Button>
                 </Flex>
-                <Button variant="neutral">Button</Button>
-              </Flex>
-            </Card>
-
-            <Card
-              direction="horizontal"
-              variant="stroke"
-              padding="600"
-              asset={
-                <Image
-                  src="https://cdn.builder.io/api/v1/image/assets%2F83db4d91283a4dbc9917f4be2689a9a3%2F3cc4bb157d7d44a28dfd1c85491e8190?format=webp&width=800"
-                  alt="Feature 2"
-                  aspectRatio="1-1"
-                  size="medium"
-                />
-              }
-            >
-              <Flex direction="column" gap="400">
-                <Flex direction="column" gap="200">
-                  <Text elementType="h3" variant="heading">
-                    Title
-                  </Text>
-                  <Text variant="body">
-                    Body text for whatever you'd like to say. Add main takeaway
-                    points, quotes, anecdotes, or even a very very short story.
-                  </Text>
-                </Flex>
-                <Button variant="neutral">Button</Button>
-              </Flex>
-            </Card>
-
-            <Card
-              direction="horizontal"
-              variant="stroke"
-              padding="600"
-              asset={
-                <Image
-                  src="https://cdn.builder.io/api/v1/image/assets%2F83db4d91283a4dbc9917f4be2689a9a3%2F3cc4bb157d7d44a28dfd1c85491e8190?format=webp&width=800"
-                  alt="Feature 3"
-                  aspectRatio="1-1"
-                  size="medium"
-                />
-              }
-            >
-              <Flex direction="column" gap="400">
-                <Flex direction="column" gap="200">
-                  <Text elementType="h3" variant="heading">
-                    Title
-                  </Text>
-                  <Text variant="body">
-                    Body text for whatever you'd like to say. Add main takeaway
-                    points, quotes, anecdotes, or even a very very short story.
-                  </Text>
-                </Flex>
-                <Button variant="neutral">Button</Button>
-              </Flex>
-            </Card>
+              </Card>
+            ))}
           </Flex>
         </Flex>
       </Section>
