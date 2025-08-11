@@ -93,13 +93,7 @@ export function About() {
             heading="Heading"
             subheading="Subheading"
           />
-          <Grid
-            container
-            type="third"
-            gap={flexGap}
-            alignPrimary="center"
-            alignSecondary="stretch"
-          >
+          <Grid container type="third" gap={flexGap}>
             {Array.from({ length: 6 }, (_, i) => (
               <Card
                 key={i}
@@ -116,10 +110,8 @@ export function About() {
                 }
               >
                 <Flex direction="column" gap="200">
-                  <Text elementType="h3" variant="heading">
-                    Title
-                  </Text>
-                  <Text variant="body">
+                  <Text elementType="h3">Title</Text>
+                  <Text>
                     Body text for whatever you'd like to say. Add main takeaway
                     points, quotes, anecdotes, or even a very very short story.
                   </Text>
