@@ -1,8 +1,14 @@
-import { Hero, Card, StatsCard } from "compositions";
+import { Hero } from "compositions";
 import { useMediaQuery } from "hooks";
 import { Flex, FlexItem, Section } from "layout";
-import { Image, Text, TextContentHeading, TextContentTitle } from "primitives";
-import { IconStar } from "icons";
+import {
+  Avatar,
+  AvatarBlock,
+  Image,
+  Text,
+  TextContentHeading,
+  TextContentTitle,
+} from "primitives";
 
 export function AboutUs() {
   const { isMobile } = useMediaQuery();
@@ -90,21 +96,41 @@ export function AboutUs() {
             type="third"
             container
           >
-            <StatsCard
-              icon={<IconStar />}
-              stat="Innovation"
-              description="Constantly pushing boundaries and exploring new possibilities."
-            />
-            <StatsCard
-              icon={<IconStar />}
-              stat="Accessibility"
-              description="Ensuring design is inclusive and available to everyone."
-            />
-            <StatsCard
-              icon={<IconStar />}
-              stat="Collaboration"
-              description="Working together to create better outcomes for all."
-            />
+            <Flex direction="column" gap="400" alignSecondary="center">
+              <TextContentHeading
+                align="center"
+                heading="Innovation"
+                subheading="Constantly pushing boundaries"
+              />
+              <Text align="center">
+                We explore new possibilities and embrace creative solutions to
+                complex problems.
+              </Text>
+            </Flex>
+
+            <Flex direction="column" gap="400" alignSecondary="center">
+              <TextContentHeading
+                align="center"
+                heading="Accessibility"
+                subheading="Design for everyone"
+              />
+              <Text align="center">
+                We ensure that our designs are inclusive and available to all,
+                regardless of ability.
+              </Text>
+            </Flex>
+
+            <Flex direction="column" gap="400" alignSecondary="center">
+              <TextContentHeading
+                align="center"
+                heading="Collaboration"
+                subheading="Stronger together"
+              />
+              <Text align="center">
+                We believe that working together leads to better outcomes and
+                more creative solutions.
+              </Text>
+            </Flex>
           </Flex>
         </Flex>
       </Section>
@@ -129,83 +155,50 @@ export function AboutUs() {
             type="third"
             container
           >
-            <Card
-              padding="600"
-              variant="default"
-              direction="vertical"
-              align="center"
-              asset={
-                <Image
-                  src="https://picsum.photos/seed/person1/400/400"
-                  alt="Team member"
-                  aspectRatio="1-1"
-                  size="medium"
-                />
-              }
-            >
-              <Flex direction="column" alignSecondary="center" gap="200">
-                <TextContentHeading
-                  align="center"
-                  heading="Alex Johnson"
-                  subheading="Design Director"
-                />
-                <Text>
-                  Leading the vision and strategy for our design systems.
-                </Text>
-              </Flex>
-            </Card>
+            <Flex direction="column" gap="600" alignSecondary="center">
+              <Image
+                src="https://picsum.photos/seed/person1/400/400"
+                alt="Team member"
+                aspectRatio="1-1"
+                size="medium"
+              />
+              <AvatarBlock title="Alex Johnson" description="Design Director">
+                <Avatar initials="AJ" />
+              </AvatarBlock>
+              <Text align="center">
+                Leading the vision and strategy for our design systems.
+              </Text>
+            </Flex>
 
-            <Card
-              padding="600"
-              variant="default"
-              direction="vertical"
-              align="center"
-              asset={
-                <Image
-                  src="https://picsum.photos/seed/person2/400/400"
-                  alt="Team member"
-                  aspectRatio="1-1"
-                  size="medium"
-                />
-              }
-            >
-              <Flex direction="column" alignSecondary="center" gap="200">
-                <TextContentHeading
-                  align="center"
-                  heading="Sarah Chen"
-                  subheading="Lead Engineer"
-                />
-                <Text>
-                  Building robust and scalable component libraries.
-                </Text>
-              </Flex>
-            </Card>
+            <Flex direction="column" gap="600" alignSecondary="center">
+              <Image
+                src="https://picsum.photos/seed/person2/400/400"
+                alt="Team member"
+                aspectRatio="1-1"
+                size="medium"
+              />
+              <AvatarBlock title="Sarah Chen" description="Lead Engineer">
+                <Avatar initials="SC" />
+              </AvatarBlock>
+              <Text align="center">
+                Building robust and scalable component libraries.
+              </Text>
+            </Flex>
 
-            <Card
-              padding="600"
-              variant="default"
-              direction="vertical"
-              align="center"
-              asset={
-                <Image
-                  src="https://picsum.photos/seed/person3/400/400"
-                  alt="Team member"
-                  aspectRatio="1-1"
-                  size="medium"
-                />
-              }
-            >
-              <Flex direction="column" alignSecondary="center" gap="200">
-                <TextContentHeading
-                  align="center"
-                  heading="Marcus Lee"
-                  subheading="Product Manager"
-                />
-                <Text>
-                  Connecting design and business to drive impact.
-                </Text>
-              </Flex>
-            </Card>
+            <Flex direction="column" gap="600" alignSecondary="center">
+              <Image
+                src="https://picsum.photos/seed/person3/400/400"
+                alt="Team member"
+                aspectRatio="1-1"
+                size="medium"
+              />
+              <AvatarBlock title="Marcus Lee" description="Product Manager">
+                <Avatar initials="ML" />
+              </AvatarBlock>
+              <Text align="center">
+                Connecting design and business to drive impact.
+              </Text>
+            </Flex>
           </Flex>
         </Flex>
       </Section>
