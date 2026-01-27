@@ -15,7 +15,7 @@ function App() {
       <Header />
       <Demo />
       <WelcomeHero />
-      {/* <AboutUs /> */}
+      <AboutUs />
       <PanelSections />
       <PricingGrid />
       <FAQs />
