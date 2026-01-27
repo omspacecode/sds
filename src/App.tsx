@@ -1,5 +1,6 @@
 import { Footer, Header } from "compositions";
 import { AllProviders } from "data";
+import { AboutUs } from "./examples/AboutUs";
 import { Demo } from "./examples/Demo";
 import { FAQs } from "./examples/FAQs";
 import { PanelSections } from "./examples/PanelSections";
@@ -14,6 +15,7 @@ function App() {
       <Header />
       <Demo />
       <WelcomeHero />
+      <AboutUs />
       <PanelSections />
       <PricingGrid />
       <FAQs />
