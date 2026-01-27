@@ -1,8 +1,7 @@
-import { Hero } from "compositions";
+import { Hero, Card, StatsCard } from "compositions";
 import { useMediaQuery } from "hooks";
 import { Flex, FlexItem, Section } from "layout";
 import { Image, Text, TextContentHeading, TextContentTitle } from "primitives";
-import { Card, StatsCard } from "compositions/Cards/Cards";
 import { IconStar } from "icons";
 
 export function AboutUs() {
