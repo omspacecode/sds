@@ -1,0 +1,27 @@
+.banner {
+  position: relative;
+  overflow: hidden;
+  background: var(--sds-color-background-default-default);
+  border-bottom: var(--sds-size-stroke-border) solid
+    var(--sds-color-border-default-default);
+}
+
+.banner-canvas-container {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.banner-small {
+  min-height: 200px;
+}
+
+.banner-medium {
+  min-height: 400px;
+}
+
+.banner-large {
+  min-height: 600px;
+}
