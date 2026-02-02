@@ -42,7 +42,7 @@ function SceneLoader({ variant }: { variant: BannerVariant }) {
         return ParticlesScene;
       case "gradient":
       default:
-        return GradientScene;
+        return BasicScene;
     }
   })();
 
