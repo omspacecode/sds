@@ -1,4 +1,4 @@
-// export * from "./Banner/Banner";
+export * from "./Banner/Banner";
 export * from "./Banner/BannerTest";
 export * from "./Cards/Cards";
 export * from "./Footers/Footers";
