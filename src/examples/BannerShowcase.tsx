@@ -1,23 +1,23 @@
 import { Banner } from "compositions";
 import { Flex, Section } from "layout";
-import { Text } from "primitives";
+import { TextContentHeading } from "primitives";
 
 export function BannerShowcase() {
   return (
-    <Section variant="neutral">
+    <Section variant="neutral" padding="1200">
       <Flex direction="column" gap="1200">
         <Flex direction="column" gap="400">
-          <Text className="heading">Gradient Banner</Text>
+          <TextContentHeading>Gradient Banner - Rotating Icosahedron</TextContentHeading>
           <Banner variant="gradient" height="medium" />
         </Flex>
 
         <Flex direction="column" gap="400">
-          <Text className="heading">Animated Shapes Banner</Text>
+          <TextContentHeading>Animated Shapes - Cubes and Sphere</TextContentHeading>
           <Banner variant="animated-shapes" height="medium" />
         </Flex>
 
         <Flex direction="column" gap="400">
-          <Text className="heading">Particles Banner</Text>
+          <TextContentHeading>Particles - Dynamic Particle System</TextContentHeading>
           <Banner variant="particles" height="medium" />
         </Flex>
       </Flex>
