@@ -1,12 +1,14 @@
 import { useFrame, useThree } from "@react-three/fiber";
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { Mesh } from "three";
 
 export function SimpleScene() {
   const meshRef = useRef<Mesh>(null);
   const { camera } = useThree();
 
-  camera.position.z = 3;
+  useEffect(() => {
+    camera.position.z = 3;
+  }, [camera]);
 
   useFrame(() => {
     if (meshRef.current) {
