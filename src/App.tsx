@@ -1,4 +1,4 @@
-import { Footer, Header } from "compositions";
+import { BannerTest, Footer, Header } from "compositions";
 import { AllProviders } from "data";
 import { Demo } from "./examples/Demo";
 import { FAQs } from "./examples/FAQs";
@@ -12,6 +12,7 @@ function App() {
   return (
     <AllProviders>
       <Header />
+      <BannerTest height="medium" />
       <Demo />
       <WelcomeHero />
       <PanelSections />
