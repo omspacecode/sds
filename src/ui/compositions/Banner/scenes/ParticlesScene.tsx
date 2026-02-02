@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { useFrame, useThree } from "@react-three/fiber";
-import { Points, BufferGeometry, PointsMaterial, Vector3 } from "three";
+import { Points, BufferGeometry, PointsMaterial, BufferAttribute } from "three";
 
 export function ParticlesScene() {
   const pointsRef = useRef<Points>(null);
@@ -20,10 +20,7 @@ export function ParticlesScene() {
         positions[i + 2] = (Math.random() - 0.5) * 40;
       }
 
-      geometry.setAttribute(
-        "position",
-        new (window as any).THREE.BufferAttribute(positions, 3)
-      );
+      geometry.setAttribute("position", new BufferAttribute(positions, 3));
       pointsRef.current.geometry = geometry;
     }
   }, [camera]);
