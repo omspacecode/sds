@@ -12,6 +12,11 @@ export interface BannerProps {
   className?: string;
 }
 
+const BasicScene = lazy(() =>
+  import("./scenes/BasicScene").then((mod) => ({
+    default: mod.BasicScene,
+  }))
+);
 const GradientScene = lazy(() =>
   import("./scenes/GradientScene").then((mod) => ({
     default: mod.GradientScene,
