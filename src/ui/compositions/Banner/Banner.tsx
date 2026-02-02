@@ -1,6 +1,7 @@
 import clsx from "clsx";
 import { Canvas } from "@react-three/fiber";
 import { Suspense } from "react";
+import { SimpleScene } from "./scenes/SimpleScene";
 import { GradientScene } from "./scenes/GradientScene";
 import { AnimatedShapesScene } from "./scenes/AnimatedShapesScene";
 import { ParticlesScene } from "./scenes/ParticlesScene";
