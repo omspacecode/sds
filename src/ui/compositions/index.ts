@@ -1,3 +1,4 @@
+export * from "./Banner/Banner";
 export * from "./Cards/Cards";
 export * from "./Footers/Footers";
 export * from "./Forms/Forms";
