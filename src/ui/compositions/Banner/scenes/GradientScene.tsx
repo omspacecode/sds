@@ -24,12 +24,11 @@ export function GradientScene() {
       <pointLight position={[-10, -10, 10]} intensity={0.6} color="#8b5cf6" />
 
       <mesh ref={meshRef}>
-        <icosahedronGeometry args={[3, 4]} />
+        <dodecahedronGeometry args={[2, 0]} />
         <meshPhongMaterial
           color="#6366f1"
           emissive="#4f46e5"
           wireframe={false}
-          shininess={100}
         />
       </mesh>
     </>
