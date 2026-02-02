@@ -12,7 +12,7 @@ function App() {
   return (
     <AllProviders>
       <Header />
-      <Banner variant="gradient" height="medium" />
+      <BannerThree variant="gradient" height="medium" />
       <Demo />
       <WelcomeHero />
       <PanelSections />
