@@ -29,6 +29,7 @@ export function GradientScene() {
           color="#6366f1"
           emissive="#4f46e5"
           wireframe={false}
+          shininess={100}
         />
       </mesh>
     </>
