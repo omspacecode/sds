@@ -33,7 +33,10 @@ export function Banner({
 }: BannerProps) {
   return (
     <section className={clsx("banner", `banner-${height}`, className)}>
-      <Canvas>
+      <Canvas
+        camera={{ position: [0, 0, 5], fov: 50, aspect: window.innerWidth / window.innerHeight }}
+        gl={{ antialias: true, alpha: true }}
+      >
         <Suspense fallback={null}>
           <SceneLoader variant={variant} />
         </Suspense>
