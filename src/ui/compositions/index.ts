@@ -1,4 +1,5 @@
-export * from "./Banner/Banner";
+export * from "./Banner/BannerThree";
+export { BannerThree as Banner } from "./Banner/BannerThree";
 export * from "./Banner/BannerTest";
 export * from "./Cards/Cards";
 export * from "./Footers/Footers";
