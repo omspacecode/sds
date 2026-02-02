@@ -81,3 +81,14 @@ h6,
 p {
   margin: 0;
 }
+
+.hero-title {
+  font: var(--sds-font-heading-800);
+  color: var(--sds-color-text-default-default);
+  text-align: center;
+}
+
+.hero-subtitle {
+  color: var(--sds-color-text-default-secondary);
+  max-width: 600px;
+}
